@@ -10,5 +10,6 @@ class Calculator{
         Calculator calculator = new Calculator();
         int result = calculator.add(a, b);
         System.out.println("The result is: " + result);
+        System.out.println("This is a simple calculator program."); 
     }   
 }
